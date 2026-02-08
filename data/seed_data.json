@@ -1,0 +1,62 @@
+{
+  "attractions": [
+    {
+      "id": "mys-001",
+      "name": "Mysore Palace",
+      "category": "Heritage",
+      "description": "The historical palace of the Kingdom of Mysore, famous for its Indo-Saracenic architecture.",
+      "sustainability_score": 0.85,
+      "estimated_crowd": "High",
+      "waste_management": "Excellent",
+      "carbon_footprint": "Low (Solar powered lighting)"
+    },
+    {
+      "id": "mys-002",
+      "name": "Chamundi Hills",
+      "category": "Nature/Religious",
+      "description": "A hill overlooking Mysore with the Chamundeshwari Temple at the top.",
+      "sustainability_score": 0.70,
+      "estimated_crowd": "Very High",
+      "waste_management": "Good",
+      "carbon_footprint": "Medium (Transport emissions)"
+    },
+    {
+      "id": "mys-003",
+      "name": "Mysore Zoo",
+      "category": "Wildlife",
+      "description": "One of the oldest and most popular zoos in India.",
+      "sustainability_score": 0.90,
+      "estimated_crowd": "High",
+      "waste_management": "Excellent",
+      "carbon_footprint": "Low"
+    },
+    {
+      "id": "mys-004",
+      "name": "Brindavan Gardens",
+      "category": "Parks",
+      "description": "Famous for its musical fountain and symmetric design.",
+      "sustainability_score": 0.65,
+      "estimated_crowd": "High",
+      "waste_management": "Fair",
+      "carbon_footprint": "High (Lighting/Water pumps)"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "ven-001",
+      "name": "Kaveri Silk Emporium",
+      "type": "Artisan/Retail",
+      "products": ["Mysore Silk Saree", "Sandalwood Carvings"],
+      "sustainability_badge": "Platinum",
+      "location": "Near Palace Gate"
+    },
+    {
+      "id": "ven-002",
+      "name": "Heritage Crafts Collective",
+      "type": "Artisan Village",
+      "products": ["Inlay Work", "Handmade Toys"],
+      "sustainability_badge": "Gold",
+      "location": "Srirangapatna Road"
+    }
+  ]
+}
